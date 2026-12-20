@@ -1,0 +1,4 @@
+order_id,customer_id,category,qty,price,rating,order_date,delivery_days,reason
+O00021,C0067,Clothing,0,23753.0,3,2025-09-07,5,Quantity is below 1
+O00056,C0169,Sports,5,,4,2025-07-26,4,Price is missing or invalid
+O00089,C0084,Electronics,4,19840.0,2,,2,Date does not exist

@@ -1,0 +1,9 @@
+Raw orders: 1000
+Duplicates removed: 0
+Rejected orders: 3
+Clean orders: 997
+
+order_id                      reason
+  O00021         Quantity is below 1
+  O00056 Price is missing or invalid
+  O00089         Date does not exist
